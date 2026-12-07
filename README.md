@@ -29,7 +29,8 @@ So everything is forced through the appliance but the storage account arrive wit
 
 
 The last part was the name the one that closes the ticket. So I'm looking up the name and DNS. I'm back to the private DNS zone and looking for the records set under DNS management. I went into the 
-storage and looked in the Ip configurations for the private Ip address that closed the ticket. <img width="879" height="427" alt="Screenshot 2026-12-07 184059" src="https://github.com/user-attachments/assets/238530d9-7919-4001-b1d8-af09c4d39fb9" />
+storage and looked in the Ip configurations for the private Ip address that closed the ticket. 
+<img width="879" height="427" alt="Screenshot 2026-12-07 184059" src="https://github.com/user-attachments/assets/238530d9-7919-4001-b1d8-af09c4d39fb9" />
 
 
 
