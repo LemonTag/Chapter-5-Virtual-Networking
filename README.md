@@ -24,18 +24,21 @@ Then I did a filter check to where do the packets leaving this subnet go. The su
 So everything is forced through the appliance but the storage account arrive without ever touching it. The public network access is disabled. I go to the endpoint private Ip address to see what happen.
 <img width="946" height="437" alt="Screenshot 2026-12-07 182736" src="https://github.com/user-attachments/assets/7d4b3b06-58bc-40fa-8ad1-250edf90ccb2" />
 
-The last part is the one that closes the ticket. So I'm looking up the name and DNS. I'm back to the private DNS zone and looking for the records set under DNS management. I went into the 
+The next part is the one that closes the ticket. So I'm looking up the name and DNS. I'm back to the private DNS zone and looking for the records set under DNS management. I went into the 
 storage and looked in the Ip configurations for the private Ip address that closed the ticket. 
-
-
 <img width="834" height="409" alt="Screenshot 2026-12-07 183407" src="https://github.com/user-attachments/assets/c8b2b629-31e2-4789-843c-d125226d64c9" />
+
+
+The last part was the name 
 
 
 
 ## What broke / what surprised me
 The most credible section in the document. Dead ends, wrong guesses, the thing that took an hour. Employers know real work is messy. This section separates you from certificate collectors.
 
+I struggled to understand how the flows worked and how they are all connected with each other. 
 
+What surprised me is that 
 
 
 
