@@ -13,15 +13,21 @@ Platform: Microsoft Azure Environment: Live multi-user Azure training tenant Ser
 
 ## Investigation
 The core. Numbered steps IN YOUR OWN WORDS: what you looked at, what you found, what you concluded at each step. 6 to 12 screenshots of meaningful moments (portal views, query results, before/after).
-I first went to the vnet to find where the traffic came from. I went into the subnets and I found the IP that was used. <img width="1892" height="714" alt="Screenshot 2026-12-04 182003" src="https://github.com/user-attachments/assets/ee03d492-8d38-4cfb-b372-b304140c92e1" />
+I first went to the vnet to find where the traffic came from. I went into the subnets and I found the IP that was used. 
 
-I then went to check the filter and went to the nsg lad workload I found that one source is allowed over the http. <img width="1518" height="512" alt="Screenshot 2026-12-04 182343" src="https://github.com/user-attachments/assets/9b4aefc2-7b8c-403f-8a5f-3f4caf72c705" />
+<img width="1892" height="714" alt="Screenshot 2026-12-04 182003" src="https://github.com/user-attachments/assets/ee03d492-8d38-4cfb-b372-b304140c92e1" />
+
+I then went to check the filter and went to the nsg lad workload I found that one source is allowed over the http. 
+
+<img width="1518" height="512" alt="Screenshot 2026-12-04 182343" src="https://github.com/user-attachments/assets/9b4aefc2-7b8c-403f-8a5f-3f4caf72c705" />
 
 
 Then I did a filter check to where do the packets leaving this subnet go. The subnet has a route table attached in the rt-lab-workload and I looked for the next hop IP address.
+
 <img width="686" height="386" alt="Screenshot 2026-12-07 181345" src="https://github.com/user-attachments/assets/f46adc3b-b1e3-49dd-9086-57bcc75f6707" />
 
 So everything is forced through the appliance but the storage account arrive without ever touching it. The public network access is disabled. I go to the endpoint private Ip address to see what happen.
+
 <img width="946" height="437" alt="Screenshot 2026-12-07 182736" src="https://github.com/user-attachments/assets/7d4b3b06-58bc-40fa-8ad1-250edf90ccb2" />
 
 
@@ -30,6 +36,7 @@ So everything is forced through the appliance but the storage account arrive wit
 
 The last part was the name the one that closes the ticket. So I'm looking up the name and DNS. I'm back to the private DNS zone and looking for the records set under DNS management. I went into the 
 storage and looked in the Ip configurations for the private Ip address that closed the ticket. 
+
 <img width="879" height="427" alt="Screenshot 2026-12-07 184059" src="https://github.com/user-attachments/assets/238530d9-7919-4001-b1d8-af09c4d39fb9" />
 
 
