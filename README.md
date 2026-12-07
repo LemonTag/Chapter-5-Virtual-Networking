@@ -24,12 +24,13 @@ Then I did a filter check to where do the packets leaving this subnet go. The su
 So everything is forced through the appliance but the storage account arrive without ever touching it. The public network access is disabled. I go to the endpoint private Ip address to see what happen.
 <img width="946" height="437" alt="Screenshot 2026-12-07 182736" src="https://github.com/user-attachments/assets/7d4b3b06-58bc-40fa-8ad1-250edf90ccb2" />
 
-The next part is the one that closes the ticket. So I'm looking up the name and DNS. I'm back to the private DNS zone and looking for the records set under DNS management. I went into the 
-storage and looked in the Ip configurations for the private Ip address that closed the ticket. 
+
 <img width="834" height="409" alt="Screenshot 2026-12-07 183407" src="https://github.com/user-attachments/assets/c8b2b629-31e2-4789-843c-d125226d64c9" />
 
 
-The last part was the name 
+The last part was the name the one that closes the ticket. So I'm looking up the name and DNS. I'm back to the private DNS zone and looking for the records set under DNS management. I went into the 
+storage and looked in the Ip configurations for the private Ip address that closed the ticket. <img width="879" height="427" alt="Screenshot 2026-12-07 184059" src="https://github.com/user-attachments/assets/238530d9-7919-4001-b1d8-af09c4d39fb9" />
+
 
 
 
@@ -38,8 +39,12 @@ The most credible section in the document. Dead ends, wrong guesses, the thing t
 
 I struggled to understand how the flows worked and how they are all connected with each other. 
 
-What surprised me is that 
+What surprised me is that how the nvet packet never leaves while everything else is doing their own thing without it. 
 
+at are the implications of not having PIM. Or what if interns or even seniors deploy resources carelessly without reviewing anything? 
+
+
+As you learn more, you can pick up on worse case scenario's and as cybersecurity professional, our jobs are entirely focused on knowing every possible way something can break or be abused.
 
 
 ## Findings and recommendations
