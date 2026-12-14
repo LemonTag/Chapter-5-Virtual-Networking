@@ -90,6 +90,7 @@ This explains why the application can reach the storage account even though publ
 
 
 WHAT I WOULD FLAG
+
 Although the connection works as configured, I would flag one thing for the network team.
 
 The private endpoint traffic bypasses the network virtual appliance. I would confirm whether this is intentional and whether the organization has another method of monitoring and inspecting that traffic.
@@ -107,6 +108,7 @@ I also learned that having a route through a network appliance does not necessar
 
 
 PIM AND DEPLOYMENT RISKS
+
 There are two different security concerns worth understanding here.
 
 What happens if an organization does not use PIM?
