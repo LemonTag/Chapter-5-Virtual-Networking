@@ -78,7 +78,7 @@ The application does not need to know or manually enter the private IP address.k
 
 <img width="879" height="427" alt="Screenshot 2026-12-07 184059" src="https://github.com/user-attachments/assets/238530d9-7919-4001-b1d8-af09c4d39fb9" />
 
-THE ANSWER – Ticket resolution
+Ticket resolution
 The application reaches the customer-data storage account through a private endpoint inside the Azure virtual network.
 
 The workload starts in snet-workload and uses DNS to resolve the storage account's hostname to the private endpoint's IP address. The NSG evaluates the traffic, and the route table's more specific private endpoint route takes priority over the general forced-tunnel route.
@@ -86,6 +86,7 @@ The workload starts in snet-workload and uses DNS to resolve the storage account
 As a result, traffic reaches the storage account through Azure Private Link without using its public endpoint or passing through the network virtual appliance.
 
 This explains why the application can reach the storage account even though public network access is disabled.
+
 
 
 WHAT I WOULD FLAG
