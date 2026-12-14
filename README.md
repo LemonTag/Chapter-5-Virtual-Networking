@@ -156,13 +156,6 @@ The storage account has a private endpoint that provides a private IP address in
 THE NAME: How did the app find the private address?
 DNS (Domain Name System) translates the storage account's hostname into an IP address.
 
-
-
-
-
-
-
-
-
-
 WHAT I WOULD FLAG: One or two lines. Even a correctly configured path has something worth noting: is the network team aware storage traffic bypasses inspection? Is that intended? A good analyst questions risky configurations they find and report back, not necessarily just an answer to their original question.
+
+I would flag that traffic going to the private endpoint bypasses the network virtual appliance and its inspection. I would ask the network team whether this is intentional and confirm that other security controls are monitoring the storage traffic.
